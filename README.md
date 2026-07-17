@@ -4,7 +4,7 @@ Uma Pokédex web moderna e dinâmica, construída com React + TypeScript, consum
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Listagem completa**: todos os Pokémon disponíveis na PokéAPI (incluindo formas alternativas, megas e variantes regionais), com scroll infinito.
 - **Busca**: por nome ou número da Pokédex.
@@ -14,7 +14,7 @@ Uma Pokédex web moderna e dinâmica, construída com React + TypeScript, consum
 - **Navegação rápida**: botões de anterior/próximo para navegar entre Pokémon sem voltar à listagem.
 - **Visual dinâmico**: cards e páginas com gradientes baseados no tipo do Pokémon, animações suaves com Framer Motion e tema escuro.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - [React 19](https://react.dev) + [TypeScript](https://www.typescriptlang.org)
 - [Vite](https://vite.dev)
@@ -23,7 +23,7 @@ Uma Pokédex web moderna e dinâmica, construída com React + TypeScript, consum
 - [React Router](https://reactrouter.com)
 - [PokéAPI](https://pokeapi.co) como fonte de dados
 
-## 🚀 Rodando localmente
+## Rodando localmente
 
 ```bash
 npm install
@@ -40,7 +40,7 @@ npm run preview  # preview do build de produção
 npm run lint     # lint com oxlint
 ```
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 src/
@@ -52,7 +52,7 @@ src/
   typeColors.ts # paleta de cores por tipo de Pokémon
 ```
 
-## 📝 Nota
+## Nota
 
 As descrições dos Pokémon são exibidas em inglês pois a PokéAPI não disponibiliza esse campo (`flavor_text_entries`) em português.
 
